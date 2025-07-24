@@ -20,45 +20,6 @@
       </LINK>
       <COMP relation="DependsOnDependency">
         <OBJECT>
-          <ID name="nodeType" mc="Infrastructure.Dependency" uid="fa7e8794-246e-40d9-925c-5f23fe9e8f40"/>
-          <ATTRIBUTES>
-            <ATT name="Name"><![CDATA[nodeType]]></ATT>
-            <ATT name="status">1970354901745664</ATT>
-          </ATTRIBUTES>
-          <DEPENDENCIES>
-            <LINK relation="DependsOn">
-              <ID name="MyrtoCompute" mc="Standard.Class" uid="c16f13df-55ee-4927-8526-3d6b5387bdbc"/>
-            </LINK>
-            <LINK relation="Extension">
-              <FOREIGNID name="MDAAssocDep" mc="Infrastructure.Stereotype" uid="94b7efa5-f94c-4d1d-896f-f103e56a8e2e"/>
-            </LINK>
-            <COMP relation="Tag">
-              <OBJECT>
-                <ID name="" mc="Infrastructure.TaggedValue" uid="9f17c9bc-ba9e-46be-ac97-a6425cc2446c"/>
-                <ATTRIBUTES>
-                  <ATT name="Name"></ATT>
-                  <ATT name="status">1970354901745664</ATT>
-                </ATTRIBUTES>
-                <DEPENDENCIES>
-                  <COMP relation="Actual">
-                    <OBJECT>
-                      <ID name="" mc="Infrastructure.TagParameter" uid="ee77282c-fa2f-4727-a8e4-600607d81bca"/>
-                      <ATTRIBUTES>
-                        <ATT name="Value"><![CDATA[nodeType]]></ATT>
-                        <ATT name="status">1970354901745664</ATT>
-                      </ATTRIBUTES>
-                      <DEPENDENCIES></DEPENDENCIES>
-                    </OBJECT>
-                  </COMP>
-                  <LINK relation="Definition">
-                    <FOREIGNID name="role" mc="Infrastructure.TagType" uid="7637f2fd-b750-43c1-a15c-5d0b084ca1cd"/>
-                  </LINK>
-                </DEPENDENCIES>
-              </OBJECT>
-            </COMP>
-          </DEPENDENCIES>
-        </OBJECT>
-        <OBJECT>
           <ID name="capability" mc="Infrastructure.Dependency" uid="32caf76e-59e9-4164-93c2-04ab90908d44"/>
           <ATTRIBUTES>
             <ATT name="Name"><![CDATA[capability]]></ATT>

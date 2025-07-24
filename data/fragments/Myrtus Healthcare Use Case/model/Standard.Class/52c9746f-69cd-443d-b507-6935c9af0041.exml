@@ -89,7 +89,7 @@
       </COMP>
       <COMP relation="OwnedEnd">
         <OBJECT>
-          <ID name="" mc="Standard.AssociationEnd" uid="95a19ea0-1082-4070-a16a-f590351a43c9"/>
+          <ID name="cloudServer" mc="Standard.AssociationEnd" uid="95a19ea0-1082-4070-a16a-f590351a43c9"/>
           <ATTRIBUTES>
             <ATT name="Aggregation">KindIsAssociation</ATT>
             <ATT name="IsChangeable">true</ATT>
@@ -102,7 +102,7 @@
             <ATT name="Visibility">Public</ATT>
             <ATT name="IsClass">false</ATT>
             <ATT name="IsAbstract">false</ATT>
-            <ATT name="Name"></ATT>
+            <ATT name="Name"><![CDATA[cloudServer]]></ATT>
             <ATT name="status">1970354901745664</ATT>
           </ATTRIBUTES>
           <DEPENDENCIES>
@@ -129,7 +129,7 @@
                 </ATTRIBUTES>
                 <DEPENDENCIES>
                   <COMP relation="Opposite">
-                    <COMPID name="" mc="Standard.AssociationEnd" uid="95a19ea0-1082-4070-a16a-f590351a43c9"/>
+                    <COMPID name="cloudServer" mc="Standard.AssociationEnd" uid="95a19ea0-1082-4070-a16a-f590351a43c9"/>
                   </COMP>
                   <COMP relation="Association">
                     <OBJECT>

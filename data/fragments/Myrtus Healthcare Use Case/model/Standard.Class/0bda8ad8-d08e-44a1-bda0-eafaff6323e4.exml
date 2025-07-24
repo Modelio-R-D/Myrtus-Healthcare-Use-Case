@@ -20,45 +20,6 @@
       </LINK>
       <COMP relation="DependsOnDependency">
         <OBJECT>
-          <ID name="capability" mc="Infrastructure.Dependency" uid="1f754b99-b2b6-42b7-ade7-56c1265e4e4a"/>
-          <ATTRIBUTES>
-            <ATT name="Name"><![CDATA[capability]]></ATT>
-            <ATT name="status">1970354901745664</ATT>
-          </ATTRIBUTES>
-          <DEPENDENCIES>
-            <LINK relation="DependsOn">
-              <ID name="sensor_data_output" mc="Standard.Class" uid="ec8f7b3c-becf-42ed-a7f9-829812d54518"/>
-            </LINK>
-            <LINK relation="Extension">
-              <FOREIGNID name="MDAAssocDep" mc="Infrastructure.Stereotype" uid="94b7efa5-f94c-4d1d-896f-f103e56a8e2e"/>
-            </LINK>
-            <COMP relation="Tag">
-              <OBJECT>
-                <ID name="" mc="Infrastructure.TaggedValue" uid="b85fbc54-1860-46d1-905d-c0dd12961be5"/>
-                <ATTRIBUTES>
-                  <ATT name="Name"></ATT>
-                  <ATT name="status">1970354901745664</ATT>
-                </ATTRIBUTES>
-                <DEPENDENCIES>
-                  <COMP relation="Actual">
-                    <OBJECT>
-                      <ID name="" mc="Infrastructure.TagParameter" uid="66e7a8e7-4cc5-49de-b46b-97c2059942ae"/>
-                      <ATTRIBUTES>
-                        <ATT name="Value"><![CDATA[capability]]></ATT>
-                        <ATT name="status">1970354901745664</ATT>
-                      </ATTRIBUTES>
-                      <DEPENDENCIES></DEPENDENCIES>
-                    </OBJECT>
-                  </COMP>
-                  <LINK relation="Definition">
-                    <FOREIGNID name="role" mc="Infrastructure.TagType" uid="7637f2fd-b750-43c1-a15c-5d0b084ca1cd"/>
-                  </LINK>
-                </DEPENDENCIES>
-              </OBJECT>
-            </COMP>
-          </DEPENDENCIES>
-        </OBJECT>
-        <OBJECT>
           <ID name="node" mc="Infrastructure.Dependency" uid="62bc4337-f407-4a0e-b840-97a8c5aa5651"/>
           <ATTRIBUTES>
             <ATT name="Name"><![CDATA[node]]></ATT>

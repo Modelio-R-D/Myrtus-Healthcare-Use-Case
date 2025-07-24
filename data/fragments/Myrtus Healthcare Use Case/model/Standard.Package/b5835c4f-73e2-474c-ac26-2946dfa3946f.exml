@@ -2,7 +2,7 @@
 <!--GENERATED FILE, PLEASE DO NOT EDIT!!!--><EXT object="Service Template" version="4">
   <OBJECT>
     <ID name="Service Template" mc="Standard.Package" uid="b5835c4f-73e2-474c-ac26-2946dfa3946f"/>
-    <PID name="Tosca model" mc="Standard.Package" uid="231f8c52-4b17-408c-aa38-666518ea423b"/>
+    <PID name="SmartRehab" mc="Standard.Package" uid="33f35679-9356-4a74-81b2-5a6c7259d2ff"/>
     <ATTRIBUTES>
       <ATT name="IsInstantiable">false</ATT>
       <ATT name="IsAbstract">false</ATT>
@@ -14,16 +14,14 @@
     </ATTRIBUTES>
     <DEPENDENCIES>
       <COMP relation="OwnedElement">
-        <COMPID name="Policies" mc="Standard.Class" uid="0986b83c-5d5a-4c75-b921-aad0f4662f17"/>
-        <COMPID name="Node types" mc="Standard.Class" uid="9d5f29a6-1a10-455b-9a47-a1d8b304c4c2"/>
-        <COMPID name="Node templates" mc="Standard.Class" uid="9dcc3ce2-48e3-4458-818d-8c48240eb276"/>
+        <COMPID name="software_component_nodes" mc="Standard.Class" uid="8ebd9bc8-3aa3-4321-ba5a-6b05179f1523"/>
+        <COMPID name="compute_nodes" mc="Standard.Class" uid="491d5594-5277-45bb-b722-5a2bde65a3c6"/>
       </COMP>
       <LINK relation="Extension">
         <FOREIGNID name="TServiceTemplate" mc="Infrastructure.Stereotype" uid="09682faf-27b8-4c4b-a5e6-22fe18303161"/>
       </LINK>
       <COMP relation="Product">
         <COMPID name="Service Template diagram" mc="Standard.StaticDiagram" uid="ce5f7a58-b83a-494b-91cd-3e862dd0cad9"/>
-        <COMPID name="Topology Template diagram" mc="Standard.StaticDiagram" uid="c71afa53-5ee0-4797-b38f-6ec03b5e7a96"/>
       </COMP>
     </DEPENDENCIES>
   </OBJECT>

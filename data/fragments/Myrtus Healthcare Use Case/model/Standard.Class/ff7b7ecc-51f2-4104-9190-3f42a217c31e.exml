@@ -1,0 +1,42 @@
+<?xml version="1.0" ?>
+<!--GENERATED FILE, PLEASE DO NOT EDIT!!!--><EXT object="low_latency_breach_trigger" version="4">
+  <OBJECT>
+    <ID name="low_latency_breach_trigger" mc="Standard.Class" uid="ff7b7ecc-51f2-4104-9190-3f42a217c31e"/>
+    <PID name="latency_requirement" mc="Standard.Class" uid="972c8034-8a3d-4e36-b9f0-8663c4078764"/>
+    <ATTRIBUTES>
+      <ATT name="IsActive">false</ATT>
+      <ATT name="IsMain">false</ATT>
+      <ATT name="IsElementary">false</ATT>
+      <ATT name="IsAbstract">false</ATT>
+      <ATT name="IsLeaf">false</ATT>
+      <ATT name="IsRoot">false</ATT>
+      <ATT name="Visibility">Public</ATT>
+      <ATT name="Name"><![CDATA[low_latency_breach_trigger]]></ATT>
+      <ATT name="status">1970354901745664</ATT>
+    </ATTRIBUTES>
+    <DEPENDENCIES>
+      <LINK relation="Extension">
+        <FOREIGNID name="Trigger" mc="Infrastructure.Stereotype" uid="d385b57a-f3ae-45f5-90b4-bfc96c3ea0c3"/>
+      </LINK>
+      <COMP relation="Properties">
+        <OBJECT>
+          <ID name="d385b57a-f3ae-45f5-90b4-bfc96c3ea0c3" mc="Infrastructure.TypedPropertyTable" uid="977b5a8f-5a49-42c5-8206-a73592667323"/>
+          <ATTRIBUTES>
+            <ATT name="Name"><![CDATA[d385b57a-f3ae-45f5-90b4-bfc96c3ea0c3]]></ATT>
+            <ATT name="Content"><![CDATA[#Wed Jun 04 15:23:34 CEST 2025
+action=notify\:\n "Latency breach\: VRClient to GameServer latency > 50ms\!"
+condition=response_time > 50ms
+description=Triggered if the visual feedback latency exceeds 50ms.
+]]></ATT>
+            <ATT name="status">1970354901745664</ATT>
+          </ATTRIBUTES>
+          <DEPENDENCIES>
+            <LINK relation="Type">
+              <FOREIGNID name="TriggerTable" mc="Infrastructure.PropertyTableDefinition" uid="79e95ecd-2038-452e-89c3-8fb65ecf1363"/>
+            </LINK>
+          </DEPENDENCIES>
+        </OBJECT>
+      </COMP>
+    </DEPENDENCIES>
+  </OBJECT>
+</EXT>

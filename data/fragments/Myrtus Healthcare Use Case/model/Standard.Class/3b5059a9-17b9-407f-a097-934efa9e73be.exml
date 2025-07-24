@@ -18,7 +18,6 @@
       <COMP relation="OwnedElement">
         <COMPID name="sensor_data_input" mc="Standard.Class" uid="48d04f4a-a14d-4968-8c4d-6f8398537476"/>
         <COMPID name="host" mc="Standard.Class" uid="64b76b06-08b0-4ad1-8d4f-4fdfb521aed9"/>
-        <COMPID name="host" mc="Standard.Class" uid="b03bfd8c-eca7-48b1-a69c-a3c2f3f56d0f"/>
       </COMP>
       <LINK relation="Extension">
         <FOREIGNID name="TRequirementDefinitionType" mc="Infrastructure.Stereotype" uid="622c76d1-f337-471e-984a-2af659417163"/>

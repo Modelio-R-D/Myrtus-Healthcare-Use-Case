@@ -17,7 +17,7 @@
     <DEPENDENCIES>
       <COMP relation="OwnedEnd">
         <OBJECT>
-          <ID name="" mc="Standard.AssociationEnd" uid="b796428d-4e13-44fe-9558-28a872cbe065"/>
+          <ID name="gameServer" mc="Standard.AssociationEnd" uid="b796428d-4e13-44fe-9558-28a872cbe065"/>
           <ATTRIBUTES>
             <ATT name="Aggregation">KindIsAssociation</ATT>
             <ATT name="IsChangeable">true</ATT>
@@ -30,7 +30,7 @@
             <ATT name="Visibility">Public</ATT>
             <ATT name="IsClass">false</ATT>
             <ATT name="IsAbstract">false</ATT>
-            <ATT name="Name"></ATT>
+            <ATT name="Name"><![CDATA[gameServer]]></ATT>
             <ATT name="status">1970354901745664</ATT>
           </ATTRIBUTES>
           <DEPENDENCIES>
@@ -57,7 +57,7 @@
                 </ATTRIBUTES>
                 <DEPENDENCIES>
                   <COMP relation="Opposite">
-                    <COMPID name="" mc="Standard.AssociationEnd" uid="b796428d-4e13-44fe-9558-28a872cbe065"/>
+                    <COMPID name="gameServer" mc="Standard.AssociationEnd" uid="b796428d-4e13-44fe-9558-28a872cbe065"/>
                   </COMP>
                   <COMP relation="Association">
                     <OBJECT>
@@ -129,7 +129,7 @@
           </DEPENDENCIES>
         </OBJECT>
         <OBJECT>
-          <ID name="" mc="Standard.AssociationEnd" uid="c13329c2-6555-432c-b357-70cb8187ed35"/>
+          <ID name="patientDataStorage" mc="Standard.AssociationEnd" uid="c13329c2-6555-432c-b357-70cb8187ed35"/>
           <ATTRIBUTES>
             <ATT name="Aggregation">KindIsAssociation</ATT>
             <ATT name="IsChangeable">true</ATT>
@@ -142,7 +142,7 @@
             <ATT name="Visibility">Public</ATT>
             <ATT name="IsClass">false</ATT>
             <ATT name="IsAbstract">false</ATT>
-            <ATT name="Name"></ATT>
+            <ATT name="Name"><![CDATA[patientDataStorage]]></ATT>
             <ATT name="status">1970354901745664</ATT>
           </ATTRIBUTES>
           <DEPENDENCIES>
@@ -169,7 +169,7 @@
                 </ATTRIBUTES>
                 <DEPENDENCIES>
                   <COMP relation="Opposite">
-                    <COMPID name="" mc="Standard.AssociationEnd" uid="c13329c2-6555-432c-b357-70cb8187ed35"/>
+                    <COMPID name="patientDataStorage" mc="Standard.AssociationEnd" uid="c13329c2-6555-432c-b357-70cb8187ed35"/>
                   </COMP>
                   <COMP relation="Association">
                     <OBJECT>

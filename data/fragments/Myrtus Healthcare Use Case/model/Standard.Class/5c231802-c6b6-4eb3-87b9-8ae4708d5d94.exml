@@ -89,7 +89,7 @@
       </COMP>
       <COMP relation="OwnedEnd">
         <OBJECT>
-          <ID name="" mc="Standard.AssociationEnd" uid="fc307d31-d6e9-427a-8beb-459629779d5d"/>
+          <ID name="patientDataStorage" mc="Standard.AssociationEnd" uid="fc307d31-d6e9-427a-8beb-459629779d5d"/>
           <ATTRIBUTES>
             <ATT name="Aggregation">KindIsAssociation</ATT>
             <ATT name="IsChangeable">true</ATT>
@@ -102,7 +102,7 @@
             <ATT name="Visibility">Public</ATT>
             <ATT name="IsClass">false</ATT>
             <ATT name="IsAbstract">false</ATT>
-            <ATT name="Name"></ATT>
+            <ATT name="Name"><![CDATA[patientDataStorage]]></ATT>
             <ATT name="status">1970354901745664</ATT>
           </ATTRIBUTES>
           <DEPENDENCIES>
@@ -129,7 +129,7 @@
                 </ATTRIBUTES>
                 <DEPENDENCIES>
                   <COMP relation="Opposite">
-                    <COMPID name="" mc="Standard.AssociationEnd" uid="fc307d31-d6e9-427a-8beb-459629779d5d"/>
+                    <COMPID name="patientDataStorage" mc="Standard.AssociationEnd" uid="fc307d31-d6e9-427a-8beb-459629779d5d"/>
                   </COMP>
                   <COMP relation="Association">
                     <OBJECT>
@@ -201,7 +201,7 @@
           </DEPENDENCIES>
         </OBJECT>
         <OBJECT>
-          <ID name="" mc="Standard.AssociationEnd" uid="51869f6e-51f0-4838-be41-54edd9dc632b"/>
+          <ID name="cloudServer" mc="Standard.AssociationEnd" uid="51869f6e-51f0-4838-be41-54edd9dc632b"/>
           <ATTRIBUTES>
             <ATT name="Aggregation">KindIsAssociation</ATT>
             <ATT name="IsChangeable">true</ATT>
@@ -214,7 +214,7 @@
             <ATT name="Visibility">Public</ATT>
             <ATT name="IsClass">false</ATT>
             <ATT name="IsAbstract">false</ATT>
-            <ATT name="Name"></ATT>
+            <ATT name="Name"><![CDATA[cloudServer]]></ATT>
             <ATT name="status">1970354901745664</ATT>
           </ATTRIBUTES>
           <DEPENDENCIES>
@@ -241,7 +241,7 @@
                 </ATTRIBUTES>
                 <DEPENDENCIES>
                   <COMP relation="Opposite">
-                    <COMPID name="" mc="Standard.AssociationEnd" uid="51869f6e-51f0-4838-be41-54edd9dc632b"/>
+                    <COMPID name="cloudServer" mc="Standard.AssociationEnd" uid="51869f6e-51f0-4838-be41-54edd9dc632b"/>
                   </COMP>
                   <COMP relation="Association">
                     <OBJECT>

@@ -1,0 +1,28 @@
+<?xml version="1.0" ?>
+<!--GENERATED FILE, PLEASE DO NOT EDIT!!!--><EXT object="Capabilities" version="4">
+  <OBJECT>
+    <ID name="Capabilities" mc="Standard.Class" uid="2ac19a80-b326-4335-b438-cc49d1561149"/>
+    <PID name="SensorHub" mc="Standard.Class" uid="ee05165b-0787-458b-9307-e31fe1203d5f"/>
+    <ATTRIBUTES>
+      <ATT name="IsActive">false</ATT>
+      <ATT name="IsMain">false</ATT>
+      <ATT name="IsElementary">false</ATT>
+      <ATT name="IsAbstract">false</ATT>
+      <ATT name="IsLeaf">false</ATT>
+      <ATT name="IsRoot">false</ATT>
+      <ATT name="Visibility">Public</ATT>
+      <ATT name="Name"><![CDATA[Capabilities]]></ATT>
+      <ATT name="status">1970354901745664</ATT>
+    </ATTRIBUTES>
+    <DEPENDENCIES>
+      <COMP relation="OwnedElement">
+        <COMPID name="os" mc="Standard.Class" uid="f5b6aa2c-afba-484f-b541-c1aeeb10b34c"/>
+        <COMPID name="sensor_data_output" mc="Standard.Class" uid="d5c19464-a492-4b1f-9666-cff866745fcb"/>
+        <COMPID name="admin_endpoint" mc="Standard.Class" uid="d4b76fd3-4c88-40ed-b84e-7e2023b4947f"/>
+      </COMP>
+      <LINK relation="Extension">
+        <FOREIGNID name="TCapabilityDefinitionsType" mc="Infrastructure.Stereotype" uid="ac0418b1-a726-46e6-ac59-310f0055050f"/>
+      </LINK>
+    </DEPENDENCIES>
+  </OBJECT>
+</EXT>

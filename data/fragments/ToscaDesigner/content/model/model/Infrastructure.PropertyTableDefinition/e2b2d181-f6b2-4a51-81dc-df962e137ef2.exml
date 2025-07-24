@@ -23,7 +23,7 @@
             </LINK>
             <COMP relation="Descriptor">
               <OBJECT>
-                <ID name="" mc="Infrastructure.Note" uid="14b561f0-7d93-4e25-99de-e1440d4290bf"/>
+                <ID name="" mc="Infrastructure.Note" uid="256110c2-18c9-44b5-a638-2251d172d55d"/>
                 <ATTRIBUTES>
                   <ATT name="Content"><![CDATA[%propertydefinition.TCapabilityDefinitionTable.constraints.description]]></ATT>
                   <ATT name="MimeType"><![CDATA[text/plain]]></ATT>
@@ -53,7 +53,7 @@
             </LINK>
             <COMP relation="Descriptor">
               <OBJECT>
-                <ID name="" mc="Infrastructure.Note" uid="ceb7a9f6-6566-4a16-a92f-1890b05de07e"/>
+                <ID name="" mc="Infrastructure.Note" uid="502b3d08-56ef-426c-9ac9-a61ab700e492"/>
                 <ATTRIBUTES>
                   <ATT name="Content"><![CDATA[%propertydefinition.TCapabilityDefinitionTable.lowerBound.description]]></ATT>
                   <ATT name="MimeType"><![CDATA[text/plain]]></ATT>
@@ -83,7 +83,7 @@
             </LINK>
             <COMP relation="Descriptor">
               <OBJECT>
-                <ID name="" mc="Infrastructure.Note" uid="d2d91624-f3c4-40be-ad7e-5ab0c0d75606"/>
+                <ID name="" mc="Infrastructure.Note" uid="2a351898-134e-49af-8ae5-8ef8065bc417"/>
                 <ATTRIBUTES>
                   <ATT name="Content"><![CDATA[%propertydefinition.TCapabilityDefinitionTable.upperBound.description]]></ATT>
                   <ATT name="MimeType"><![CDATA[text/plain]]></ATT>

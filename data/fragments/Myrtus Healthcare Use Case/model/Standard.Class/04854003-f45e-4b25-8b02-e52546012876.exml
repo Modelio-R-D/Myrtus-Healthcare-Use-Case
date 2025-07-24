@@ -17,7 +17,6 @@
     <DEPENDENCIES>
       <COMP relation="OwnedElement">
         <COMPID name="host" mc="Standard.Class" uid="b0d728fa-8ca9-4fb4-9a9a-530cbda9f3d8"/>
-        <COMPID name="network_connectivity" mc="Standard.Class" uid="99cff55b-2ad2-463c-8388-58c4ca5953b2"/>
         <COMPID name="central_game_state" mc="Standard.Class" uid="f91f4427-9ff4-4e26-b83f-971eb7bfe059"/>
       </COMP>
       <LINK relation="Extension">

@@ -59,21 +59,21 @@
           </DEPENDENCIES>
         </OBJECT>
         <OBJECT>
-          <ID name="nodeType" mc="Infrastructure.Dependency" uid="8c92e354-e1ab-4a8c-8c2a-9e410caeaf9c"/>
+          <ID name="capability" mc="Infrastructure.Dependency" uid="d7c8121b-1f2b-4ddb-a8f7-78a02bda31ae"/>
           <ATTRIBUTES>
-            <ATT name="Name"><![CDATA[nodeType]]></ATT>
+            <ATT name="Name"><![CDATA[capability]]></ATT>
             <ATT name="status">1970354901745664</ATT>
           </ATTRIBUTES>
           <DEPENDENCIES>
             <LINK relation="DependsOn">
-              <ID name="VRHeadset" mc="Standard.Class" uid="be269937-7faa-4219-9e5a-85f401dfee40"/>
+              <FOREIGNID name="Network" mc="Standard.Class" uid="5e3fa73e-f7ee-499f-95cc-cc08bd7839d5"/>
             </LINK>
             <LINK relation="Extension">
               <FOREIGNID name="MDAAssocDep" mc="Infrastructure.Stereotype" uid="94b7efa5-f94c-4d1d-896f-f103e56a8e2e"/>
             </LINK>
             <COMP relation="Tag">
               <OBJECT>
-                <ID name="" mc="Infrastructure.TaggedValue" uid="d262c24b-1836-4f26-8bf1-838550c28565"/>
+                <ID name="" mc="Infrastructure.TaggedValue" uid="3ab7f677-5265-44a6-8c73-a5ac8bbe4602"/>
                 <ATTRIBUTES>
                   <ATT name="Name"></ATT>
                   <ATT name="status">1970354901745664</ATT>
@@ -81,9 +81,9 @@
                 <DEPENDENCIES>
                   <COMP relation="Actual">
                     <OBJECT>
-                      <ID name="" mc="Infrastructure.TagParameter" uid="d9be0cf2-be9c-47c4-b1f4-64947dc5d852"/>
+                      <ID name="" mc="Infrastructure.TagParameter" uid="557f1ba8-489a-4f1b-99e3-17c56a909749"/>
                       <ATTRIBUTES>
-                        <ATT name="Value"><![CDATA[nodeType]]></ATT>
+                        <ATT name="Value"><![CDATA[capability]]></ATT>
                         <ATT name="status">1970354901745664</ATT>
                       </ATTRIBUTES>
                       <DEPENDENCIES></DEPENDENCIES>
