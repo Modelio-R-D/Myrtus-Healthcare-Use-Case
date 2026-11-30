@@ -1,0 +1,21 @@
+<?xml version="1.0" ?>
+<!--GENERATED FILE, PLEASE DO NOT EDIT!!!--><EXT object="MyrtusHealthcareUseCase" version="4">
+  <OBJECT>
+    <ID name="MyrtusHealthcareUseCase" mc="Standard.Project" uid="d2c71f46-068a-490b-94b8-b1f444cbdc77"/>
+    <ATTRIBUTES>
+      <ATT name="ProjectContext"></ATT>
+      <ATT name="ProjectDescr"></ATT>
+      <ATT name="Name"><![CDATA[MyrtusHealthcareUseCase]]></ATT>
+      <ATT name="status">1970354901745664</ATT>
+    </ATTRIBUTES>
+    <DEPENDENCIES>
+      <COMP relation="Model">
+        <COMPID name="myrtushealthcareusecase" mc="Standard.Package" uid="adb62692-d0e3-4db1-9f93-21a871fd4b29"/>
+        <COMPID name="threat_model" mc="Standard.Package" uid="33578b51-13b8-4385-b35c-bce8d576f078"/>
+      </COMP>
+      <COMP relation="DiagramRoot">
+        <COMPID name="MyrtusHealthcareUseCaseV2" mc="Infrastructure.DiagramSet" uid="c756ac5c-3890-4dae-a756-56508f668053"/>
+      </COMP>
+    </DEPENDENCIES>
+  </OBJECT>
+</EXT>

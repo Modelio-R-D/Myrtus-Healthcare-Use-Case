@@ -1,4 +1,4 @@
-# Modelio Theme File
+C# Modelio Theme File
 # This file defines color properties and fonts for graphical elements displayed on diagrams.
 # All colors and font can be adjusted by simply using the variables below.
 
@@ -8,7 +8,7 @@ stylename = Modelio 5.3.x
 theme = true
 basestyle=default
 
-APPLICATIONCOLLABORATION_REPMODE=STRUCTURED
+APPLICATIONCOLLABORATION_REPMOD=STRUCTURED
 APPLICATIONCOMPONENT_REPMODE=STRUCTURED
 APPLICATIONEVENT_REPMODE=STRUCTURED
 APPLICATIONFUNCTION_REPMODE=STRUCTURED

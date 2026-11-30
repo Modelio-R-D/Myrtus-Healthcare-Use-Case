@@ -1,0 +1,22 @@
+<?xml version="1.0" ?>
+<!--GENERATED FILE, PLEASE DO NOT EDIT!!!--><EXT object="myrtushealthcareusecase" version="4">
+  <OBJECT>
+    <ID name="myrtushealthcareusecase" mc="Standard.Package" uid="adb62692-d0e3-4db1-9f93-21a871fd4b29"/>
+    <PID name="MyrtusHealthcareUseCase" mc="Standard.Project" uid="d2c71f46-068a-490b-94b8-b1f444cbdc77"/>
+    <ATTRIBUTES>
+      <ATT name="IsInstantiable">false</ATT>
+      <ATT name="IsAbstract">false</ATT>
+      <ATT name="IsLeaf">false</ATT>
+      <ATT name="IsRoot">false</ATT>
+      <ATT name="Visibility">Public</ATT>
+      <ATT name="Name"><![CDATA[myrtushealthcareusecase]]></ATT>
+      <ATT name="status">1970354901745664</ATT>
+    </ATTRIBUTES>
+    <DEPENDENCIES>
+      <COMP relation="OwnedElement">
+        <COMPID name="health_sp_bootup" mc="Standard.Package" uid="1c2fdc2c-3463-4b9f-9141-fb47e2069ba0"/>
+        <COMPID name="new_game_session" mc="Standard.Package" uid="2ccc0e17-daa8-4b3d-8e19-346a7500e9a5"/>
+      </COMP>
+    </DEPENDENCIES>
+  </OBJECT>
+</EXT>

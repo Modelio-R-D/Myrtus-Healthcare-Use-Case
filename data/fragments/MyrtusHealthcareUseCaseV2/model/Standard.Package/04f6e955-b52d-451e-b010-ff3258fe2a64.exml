@@ -1,0 +1,31 @@
+<?xml version="1.0" ?>
+<!--GENERATED FILE, PLEASE DO NOT EDIT!!!--><EXT object="Tosca model" version="4">
+  <OBJECT>
+    <ID name="Tosca model" mc="Standard.Package" uid="04f6e955-b52d-451e-b010-ff3258fe2a64"/>
+    <PID name="health_sp_bootup" mc="Standard.Package" uid="1c2fdc2c-3463-4b9f-9141-fb47e2069ba0"/>
+    <ATTRIBUTES>
+      <ATT name="IsInstantiable">false</ATT>
+      <ATT name="IsAbstract">false</ATT>
+      <ATT name="IsLeaf">false</ATT>
+      <ATT name="IsRoot">false</ATT>
+      <ATT name="Visibility">Public</ATT>
+      <ATT name="Name"><![CDATA[Tosca model]]></ATT>
+      <ATT name="status">1970354901745664</ATT>
+    </ATTRIBUTES>
+    <DEPENDENCIES>
+      <COMP relation="OwnedElement">
+        <COMPID name="Service Template" mc="Standard.Package" uid="82fa051f-3f22-46a3-abbe-7f391654aed6"/>
+        <COMPID name="HealthServiceProvider_Topology_Template" mc="Standard.Class" uid="e06cbfc9-981c-4f34-b337-1a9a3207f8b7"/>
+        <COMPID name="Myrtus-Compute" mc="Standard.Class" uid="11b9aefb-f095-440e-8b4c-c229aa69f100"/>
+        <COMPID name="MyrtusSWComponent" mc="Standard.Class" uid="e847a009-23a4-48f0-a816-4b3ff962954f"/>
+      </COMP>
+      <LINK relation="Extension">
+        <FOREIGNID name="ToscaModel" mc="Infrastructure.Stereotype" uid="20565008-115d-4fad-800f-134ab276f611"/>
+      </LINK>
+      <COMP relation="Product">
+        <COMPID name="HSP_v5_Tosca" mc="Standard.StaticDiagram" uid="b0128419-895c-4fb6-b387-b7f2551270c1"/>
+        <COMPID name="HSP_v5_ServiceTemplate" mc="Standard.StaticDiagram" uid="f94d2c2c-5d17-4113-8874-938d817a562f"/>
+      </COMP>
+    </DEPENDENCIES>
+  </OBJECT>
+</EXT>

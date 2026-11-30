@@ -1,0 +1,21 @@
+<?xml version="1.0" ?>
+<!--GENERATED FILE, PLEASE DO NOT EDIT!!!--><EXT object="health_sp_bootup" version="4">
+  <OBJECT>
+    <ID name="health_sp_bootup" mc="Standard.Package" uid="1c2fdc2c-3463-4b9f-9141-fb47e2069ba0"/>
+    <PID name="myrtushealthcareusecasev5" mc="Standard.Package" uid="adb62692-d0e3-4db1-9f93-21a871fd4b29"/>
+    <ATTRIBUTES>
+      <ATT name="IsInstantiable">false</ATT>
+      <ATT name="IsAbstract">false</ATT>
+      <ATT name="IsLeaf">false</ATT>
+      <ATT name="IsRoot">false</ATT>
+      <ATT name="Visibility">Public</ATT>
+      <ATT name="Name"><![CDATA[health_sp_bootup]]></ATT>
+      <ATT name="status">1970354901745664</ATT>
+    </ATTRIBUTES>
+    <DEPENDENCIES>
+      <COMP relation="OwnedElement">
+        <COMPID name="Tosca model" mc="Standard.Package" uid="04f6e955-b52d-451e-b010-ff3258fe2a64"/>
+      </COMP>
+    </DEPENDENCIES>
+  </OBJECT>
+</EXT>

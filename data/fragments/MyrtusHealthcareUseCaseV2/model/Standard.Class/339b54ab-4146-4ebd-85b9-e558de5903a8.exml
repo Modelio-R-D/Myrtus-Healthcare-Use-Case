@@ -1,0 +1,28 @@
+<?xml version="1.0" ?>
+<!--GENERATED FILE, PLEASE DO NOT EDIT!!!--><EXT object="VA_Allocation_Topology_Template" version="4">
+  <OBJECT>
+    <ID name="VA_Allocation_Topology_Template" mc="Standard.Class" uid="339b54ab-4146-4ebd-85b9-e558de5903a8"/>
+    <PID name="Tosca model" mc="Standard.Package" uid="8fafc8f1-d14b-415f-a031-f82256892bdf"/>
+    <ATTRIBUTES>
+      <ATT name="IsActive">false</ATT>
+      <ATT name="IsMain">false</ATT>
+      <ATT name="IsElementary">false</ATT>
+      <ATT name="IsAbstract">false</ATT>
+      <ATT name="IsLeaf">false</ATT>
+      <ATT name="IsRoot">false</ATT>
+      <ATT name="Visibility">Public</ATT>
+      <ATT name="Name"><![CDATA[VA_Allocation_Topology_Template]]></ATT>
+      <ATT name="status">1970354901745664</ATT>
+    </ATTRIBUTES>
+    <DEPENDENCIES>
+      <COMP relation="OwnedElement">
+        <COMPID name="python_va_brain" mc="Standard.Class" uid="fa47884d-0a77-425e-940a-c68e0b831e3b"/>
+        <COMPID name="unity_virtual_agent" mc="Standard.Class" uid="7b3e0eb0-03c7-4afb-9115-d1678a6900b3"/>
+        <COMPID name="any_cluster_compute_node" mc="Standard.Class" uid="c614f88d-aa64-4720-9a29-6d58c8bb40ed"/>
+      </COMP>
+      <LINK relation="Extension">
+        <FOREIGNID name="TTopologyTemplate" mc="Infrastructure.Stereotype" uid="a52f433c-cf19-4033-99c2-81b4af708744"/>
+      </LINK>
+    </DEPENDENCIES>
+  </OBJECT>
+</EXT>

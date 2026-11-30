@@ -1,0 +1,21 @@
+<?xml version="1.0" ?>
+<!--GENERATED FILE, PLEASE DO NOT EDIT!!!--><EXT object="new_game_session" version="4">
+  <OBJECT>
+    <ID name="new_game_session" mc="Standard.Package" uid="2ccc0e17-daa8-4b3d-8e19-346a7500e9a5"/>
+    <PID name="myrtushealthcareusecasev5" mc="Standard.Package" uid="adb62692-d0e3-4db1-9f93-21a871fd4b29"/>
+    <ATTRIBUTES>
+      <ATT name="IsInstantiable">false</ATT>
+      <ATT name="IsAbstract">false</ATT>
+      <ATT name="IsLeaf">false</ATT>
+      <ATT name="IsRoot">false</ATT>
+      <ATT name="Visibility">Public</ATT>
+      <ATT name="Name"><![CDATA[new_game_session]]></ATT>
+      <ATT name="status">1970354901745664</ATT>
+    </ATTRIBUTES>
+    <DEPENDENCIES>
+      <COMP relation="OwnedElement">
+        <COMPID name="Tosca model" mc="Standard.Package" uid="8fafc8f1-d14b-415f-a031-f82256892bdf"/>
+      </COMP>
+    </DEPENDENCIES>
+  </OBJECT>
+</EXT>
