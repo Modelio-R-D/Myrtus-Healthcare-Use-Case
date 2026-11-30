@@ -18,6 +18,7 @@
       <COMP relation="OwnedElement">
         <COMPID name="Sensor Data Sniffing" mc="Standard.Class" uid="4e59dafd-f0df-4856-bd59-cf08cb5a4159"/>
         <COMPID name="Sensor Data Spoofing" mc="Standard.Class" uid="6447b550-12dd-417f-b4be-3771c4e36cc0"/>
+        <COMPID name="Malicious Actuator Commands" mc="Standard.Class" uid="97ac652c-0f8e-412a-bf9c-5db0f0bd72e4"/>
         <COMPID name="Compromise Physical Security" mc="Standard.Class" uid="c23ec875-b226-4b41-9073-62ed74fdf8dc"/>
       </COMP>
       <LINK relation="Extension">
@@ -63,6 +64,21 @@
           <DEPENDENCIES>
             <LINK relation="DependsOn">
               <ID name="Compromise Physical Security" mc="Standard.Class" uid="c23ec875-b226-4b41-9073-62ed74fdf8dc"/>
+            </LINK>
+            <LINK relation="Extension">
+              <FOREIGNID name="Connection" mc="Infrastructure.Stereotype" uid="040af89d-22db-4117-acb5-e9ae7f333c60"/>
+            </LINK>
+          </DEPENDENCIES>
+        </OBJECT>
+        <OBJECT>
+          <ID name="" mc="Infrastructure.Dependency" uid="c7e5c38f-51d1-42de-9935-4f73a8b13691"/>
+          <ATTRIBUTES>
+            <ATT name="Name"></ATT>
+            <ATT name="status">1970354901745664</ATT>
+          </ATTRIBUTES>
+          <DEPENDENCIES>
+            <LINK relation="DependsOn">
+              <ID name="Malicious Actuator Commands" mc="Standard.Class" uid="97ac652c-0f8e-412a-bf9c-5db0f0bd72e4"/>
             </LINK>
             <LINK relation="Extension">
               <FOREIGNID name="Connection" mc="Infrastructure.Stereotype" uid="040af89d-22db-4117-acb5-e9ae7f333c60"/>

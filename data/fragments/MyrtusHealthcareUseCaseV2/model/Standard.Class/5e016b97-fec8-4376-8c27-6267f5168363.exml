@@ -50,7 +50,7 @@
               <OBJECT>
                 <ID name="" mc="Infrastructure.TagParameter" uid="9db61ba9-28d7-490f-85b5-6cce16e60489"/>
                 <ATTRIBUTES>
-                  <ATT name="Value"><![CDATA[MEDIUM]]></ATT>
+                  <ATT name="Value"><![CDATA[HIGH]]></ATT>
                   <ATT name="status">1970354901745664</ATT>
                 </ATTRIBUTES>
                 <DEPENDENCIES></DEPENDENCIES>
@@ -72,7 +72,7 @@
               <OBJECT>
                 <ID name="" mc="Infrastructure.TagParameter" uid="c73b90c6-2015-49d7-85b4-6fc315992be3"/>
                 <ATTRIBUTES>
-                  <ATT name="Value"><![CDATA[MEDIUM]]></ATT>
+                  <ATT name="Value"><![CDATA[HIGH]]></ATT>
                   <ATT name="status">1970354901745664</ATT>
                 </ATTRIBUTES>
                 <DEPENDENCIES></DEPENDENCIES>
@@ -94,7 +94,7 @@
               <OBJECT>
                 <ID name="" mc="Infrastructure.TagParameter" uid="092794fd-db28-4f5f-952d-1fb8ee6573cc"/>
                 <ATTRIBUTES>
-                  <ATT name="Value"><![CDATA[false]]></ATT>
+                  <ATT name="Value"><![CDATA[true]]></ATT>
                   <ATT name="status">1970354901745664</ATT>
                 </ATTRIBUTES>
                 <DEPENDENCIES></DEPENDENCIES>
@@ -116,7 +116,7 @@
               <OBJECT>
                 <ID name="" mc="Infrastructure.TagParameter" uid="23f6287f-458f-4a0c-899d-9f1eb0a37965"/>
                 <ATTRIBUTES>
-                  <ATT name="Value"><![CDATA[false]]></ATT>
+                  <ATT name="Value"><![CDATA[true]]></ATT>
                   <ATT name="status">1970354901745664</ATT>
                 </ATTRIBUTES>
                 <DEPENDENCIES></DEPENDENCIES>
@@ -173,7 +173,7 @@
         </OBJECT>
       </COMP>
       <COMP relation="Product">
-        <COMPID name="Tree Diagram" mc="Standard.ClassDiagram" uid="0f8a0f6a-d17d-481a-97de-5498ae74f26a"/>
+        <COMPID name="Tree Diagram" mc="Standard.ClassDiagram" uid="4dce7372-0542-4bda-8baa-6a7a91942ef1"/>
       </COMP>
     </DEPENDENCIES>
   </OBJECT>

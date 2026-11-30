@@ -52,7 +52,7 @@
               <OBJECT>
                 <ID name="" mc="Infrastructure.TagParameter" uid="698531e1-4eb5-4a7c-b62c-456e17ad41af"/>
                 <ATTRIBUTES>
-                  <ATT name="Value"><![CDATA[MEDIUM]]></ATT>
+                  <ATT name="Value"><![CDATA[HIGH]]></ATT>
                   <ATT name="status">1970354901745664</ATT>
                 </ATTRIBUTES>
                 <DEPENDENCIES></DEPENDENCIES>
@@ -74,7 +74,7 @@
               <OBJECT>
                 <ID name="" mc="Infrastructure.TagParameter" uid="0d11a995-cdb9-4d6f-9a10-dad569984c02"/>
                 <ATTRIBUTES>
-                  <ATT name="Value"><![CDATA[false]]></ATT>
+                  <ATT name="Value"><![CDATA[true]]></ATT>
                   <ATT name="status">1970354901745664</ATT>
                 </ATTRIBUTES>
                 <DEPENDENCIES></DEPENDENCIES>

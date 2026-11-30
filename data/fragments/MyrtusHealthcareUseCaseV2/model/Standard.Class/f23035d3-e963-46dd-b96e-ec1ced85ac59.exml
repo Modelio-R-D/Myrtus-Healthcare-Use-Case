@@ -19,6 +19,7 @@
         <COMPID name="Denial-of-Service (DoS)" mc="Standard.Class" uid="df31296b-4468-4b26-9c2a-687e91ae74a7"/>
         <COMPID name="Session Hijacking" mc="Standard.Class" uid="cebf035a-ceae-4a0b-89f6-6ff253673715"/>
         <COMPID name="Game Server Malware" mc="Standard.Class" uid="0ee97fa6-0b31-432f-909f-ec0b22ac2477"/>
+        <COMPID name="Health Data Leakage" mc="Standard.Class" uid="071fa955-a1e6-4198-8c39-9cf5bebdc13d"/>
       </COMP>
       <LINK relation="Extension">
         <FOREIGNID name="OR" mc="Infrastructure.Stereotype" uid="3664495d-49db-45c1-a18b-4e4e7cb08345"/>
@@ -63,6 +64,21 @@
           <DEPENDENCIES>
             <LINK relation="DependsOn">
               <ID name="Game Server Malware" mc="Standard.Class" uid="0ee97fa6-0b31-432f-909f-ec0b22ac2477"/>
+            </LINK>
+            <LINK relation="Extension">
+              <FOREIGNID name="Connection" mc="Infrastructure.Stereotype" uid="040af89d-22db-4117-acb5-e9ae7f333c60"/>
+            </LINK>
+          </DEPENDENCIES>
+        </OBJECT>
+        <OBJECT>
+          <ID name="" mc="Infrastructure.Dependency" uid="b8acea3a-8080-4c52-b209-216e45d52d2f"/>
+          <ATTRIBUTES>
+            <ATT name="Name"></ATT>
+            <ATT name="status">1970354901745664</ATT>
+          </ATTRIBUTES>
+          <DEPENDENCIES>
+            <LINK relation="DependsOn">
+              <ID name="Health Data Leakage" mc="Standard.Class" uid="071fa955-a1e6-4198-8c39-9cf5bebdc13d"/>
             </LINK>
             <LINK relation="Extension">
               <FOREIGNID name="Connection" mc="Infrastructure.Stereotype" uid="040af89d-22db-4117-acb5-e9ae7f333c60"/>

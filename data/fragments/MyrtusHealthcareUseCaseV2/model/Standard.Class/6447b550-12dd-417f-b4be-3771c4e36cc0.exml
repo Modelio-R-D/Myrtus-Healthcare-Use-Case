@@ -30,7 +30,7 @@
               <OBJECT>
                 <ID name="" mc="Infrastructure.TagParameter" uid="a18cdb93-8e37-4168-a5f9-74afbefd5932"/>
                 <ATTRIBUTES>
-                  <ATT name="Value"><![CDATA[MEDIUM]]></ATT>
+                  <ATT name="Value"><![CDATA[VERY_HIGH]]></ATT>
                   <ATT name="status">1970354901745664</ATT>
                 </ATTRIBUTES>
                 <DEPENDENCIES></DEPENDENCIES>
@@ -52,7 +52,7 @@
               <OBJECT>
                 <ID name="" mc="Infrastructure.TagParameter" uid="c60ee8fa-20bf-4130-8f7f-0b0771acbeb6"/>
                 <ATTRIBUTES>
-                  <ATT name="Value"><![CDATA[MEDIUM]]></ATT>
+                  <ATT name="Value"><![CDATA[LOW]]></ATT>
                   <ATT name="status">1970354901745664</ATT>
                 </ATTRIBUTES>
                 <DEPENDENCIES></DEPENDENCIES>
@@ -74,7 +74,7 @@
               <OBJECT>
                 <ID name="" mc="Infrastructure.TagParameter" uid="536050f4-b1a6-4ce2-8abf-0baf6700648d"/>
                 <ATTRIBUTES>
-                  <ATT name="Value"><![CDATA[false]]></ATT>
+                  <ATT name="Value"><![CDATA[true]]></ATT>
                   <ATT name="status">1970354901745664</ATT>
                 </ATTRIBUTES>
                 <DEPENDENCIES></DEPENDENCIES>
@@ -96,7 +96,7 @@
               <OBJECT>
                 <ID name="" mc="Infrastructure.TagParameter" uid="c5614444-5d3d-464c-b85b-7ac5384640c7"/>
                 <ATTRIBUTES>
-                  <ATT name="Value"><![CDATA[false]]></ATT>
+                  <ATT name="Value"><![CDATA[true]]></ATT>
                   <ATT name="status">1970354901745664</ATT>
                 </ATTRIBUTES>
                 <DEPENDENCIES></DEPENDENCIES>
@@ -156,7 +156,7 @@
         <OBJECT>
           <ID name="" mc="Infrastructure.Note" uid="a4e9468a-fa78-4c1b-9390-f178d991f594"/>
           <ATTRIBUTES>
-            <ATT name="Content"><![CDATA[Key exchange mechanism]]></ATT>
+            <ATT name="Content"><![CDATA[Hash]]></ATT>
             <ATT name="MimeType"></ATT>
             <ATT name="Name"></ATT>
             <ATT name="status">1970354901745664</ATT>
