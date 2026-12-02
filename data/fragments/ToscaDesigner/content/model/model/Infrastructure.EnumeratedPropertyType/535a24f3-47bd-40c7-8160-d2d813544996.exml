@@ -1,0 +1,32 @@
+<?xml version="1.0" ?>
+<!--GENERATED FILE, PLEASE DO NOT EDIT!!!--><EXT object="ToscaVersion" version="4">
+  <OBJECT>
+    <ID name="ToscaVersion" mc="Infrastructure.EnumeratedPropertyType" uid="535a24f3-47bd-40c7-8160-d2d813544996"/>
+    <PID name="ToscaDesigner" mc="Infrastructure.ModuleComponent" uid="942db9f9-6869-472c-b269-9ca7ec36a014"/>
+    <ATTRIBUTES>
+      <ATT name="BaseType">String</ATT>
+      <ATT name="Name"><![CDATA[ToscaVersion]]></ATT>
+      <ATT name="status">1970354901745664</ATT>
+    </ATTRIBUTES>
+    <DEPENDENCIES>
+      <COMP relation="Litteral">
+        <OBJECT>
+          <ID name="1.3" mc="Infrastructure.PropertyEnumerationLitteral" uid="e7220a85-af58-43c5-961f-06ee0ea53d9e"/>
+          <ATTRIBUTES>
+            <ATT name="Name"><![CDATA[1.3]]></ATT>
+            <ATT name="status">1970354901745664</ATT>
+          </ATTRIBUTES>
+          <DEPENDENCIES></DEPENDENCIES>
+        </OBJECT>
+        <OBJECT>
+          <ID name="2.0" mc="Infrastructure.PropertyEnumerationLitteral" uid="baed1dc9-a711-4b07-80c2-b260ea424f79"/>
+          <ATTRIBUTES>
+            <ATT name="Name"><![CDATA[2.0]]></ATT>
+            <ATT name="status">1970354901745664</ATT>
+          </ATTRIBUTES>
+          <DEPENDENCIES></DEPENDENCIES>
+        </OBJECT>
+      </COMP>
+    </DEPENDENCIES>
+  </OBJECT>
+</EXT>
