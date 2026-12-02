@@ -23,7 +23,7 @@
             </LINK>
             <COMP relation="Descriptor">
               <OBJECT>
-                <ID name="" mc="Infrastructure.Note" uid="8cd207f3-b6bd-4e05-9a82-6bb65c8a6698"/>
+                <ID name="" mc="Infrastructure.Note" uid="857c35dd-67fd-4520-8191-c81610c0613e"/>
                 <ATTRIBUTES>
                   <ATT name="Content"><![CDATA[%propertydefinition.TDefinitionTable.artifactTemplate.description]]></ATT>
                   <ATT name="MimeType"><![CDATA[text/plain]]></ATT>
@@ -53,7 +53,7 @@
             </LINK>
             <COMP relation="Descriptor">
               <OBJECT>
-                <ID name="" mc="Infrastructure.Note" uid="1a13fd59-ecd2-4522-9cc4-b5e4c20e4075"/>
+                <ID name="" mc="Infrastructure.Note" uid="a8090f1e-3a81-49ac-9ba0-4d3f28846889"/>
                 <ATTRIBUTES>
                   <ATT name="Content"><![CDATA[%propertydefinition.TDefinitionTable.artifactType.description]]></ATT>
                   <ATT name="MimeType"><![CDATA[text/plain]]></ATT>
@@ -83,7 +83,7 @@
             </LINK>
             <COMP relation="Descriptor">
               <OBJECT>
-                <ID name="" mc="Infrastructure.Note" uid="94a43e99-5fd5-4178-bcad-da447cdebee6"/>
+                <ID name="" mc="Infrastructure.Note" uid="377eb8da-64bf-4fbf-846d-5dfed47116f3"/>
                 <ATTRIBUTES>
                   <ATT name="Content"><![CDATA[%propertydefinition.TDefinitionTable.capabilityType.description]]></ATT>
                   <ATT name="MimeType"><![CDATA[text/plain]]></ATT>
@@ -113,7 +113,7 @@
             </LINK>
             <COMP relation="Descriptor">
               <OBJECT>
-                <ID name="" mc="Infrastructure.Note" uid="db242c2c-cd19-46a7-bca4-325d61f48170"/>
+                <ID name="" mc="Infrastructure.Note" uid="99cd9a74-e5e1-4669-becd-224e17e42075"/>
                 <ATTRIBUTES>
                   <ATT name="Content"><![CDATA[%propertydefinition.TDefinitionTable.extensions.description]]></ATT>
                   <ATT name="MimeType"><![CDATA[text/plain]]></ATT>
@@ -143,7 +143,7 @@
             </LINK>
             <COMP relation="Descriptor">
               <OBJECT>
-                <ID name="" mc="Infrastructure.Note" uid="ebba723b-b4ac-446e-a2e0-ff5cae6d84e2"/>
+                <ID name="" mc="Infrastructure.Note" uid="d4ccd916-c0a0-4ea2-99b3-3298349ab633"/>
                 <ATTRIBUTES>
                   <ATT name="Content"><![CDATA[%propertydefinition.TDefinitionTable.group.description]]></ATT>
                   <ATT name="MimeType"><![CDATA[text/plain]]></ATT>
@@ -173,7 +173,7 @@
             </LINK>
             <COMP relation="Descriptor">
               <OBJECT>
-                <ID name="" mc="Infrastructure.Note" uid="86bddb68-c78b-4a5c-be43-fd358aaf26f0"/>
+                <ID name="" mc="Infrastructure.Note" uid="c65b24b7-eb32-452f-9267-f12da98305c3"/>
                 <ATTRIBUTES>
                   <ATT name="Content"><![CDATA[%propertydefinition.TDefinitionTable.id.description]]></ATT>
                   <ATT name="MimeType"><![CDATA[text/plain]]></ATT>
@@ -203,7 +203,7 @@
             </LINK>
             <COMP relation="Descriptor">
               <OBJECT>
-                <ID name="" mc="Infrastructure.Note" uid="9bd5782c-2d56-4ada-9378-75a7cc3fea21"/>
+                <ID name="" mc="Infrastructure.Note" uid="2d930cc3-c1bc-4d27-8b92-a2008094811a"/>
                 <ATTRIBUTES>
                   <ATT name="Content"><![CDATA[%propertydefinition.TDefinitionTable.import.description]]></ATT>
                   <ATT name="MimeType"><![CDATA[text/plain]]></ATT>
@@ -233,7 +233,7 @@
             </LINK>
             <COMP relation="Descriptor">
               <OBJECT>
-                <ID name="" mc="Infrastructure.Note" uid="8d309346-aac1-4c96-8650-58c91a6376ac"/>
+                <ID name="" mc="Infrastructure.Note" uid="1b88f887-b44a-4272-b6d7-33b18259786a"/>
                 <ATTRIBUTES>
                   <ATT name="Content"><![CDATA[%propertydefinition.TDefinitionTable.name.description]]></ATT>
                   <ATT name="MimeType"><![CDATA[text/plain]]></ATT>
@@ -263,7 +263,7 @@
             </LINK>
             <COMP relation="Descriptor">
               <OBJECT>
-                <ID name="" mc="Infrastructure.Note" uid="74cf59f1-97ae-4df9-bcda-b8ec553673e8"/>
+                <ID name="" mc="Infrastructure.Note" uid="5b65a378-a893-4cfc-b5dd-7d131391c254"/>
                 <ATTRIBUTES>
                   <ATT name="Content"><![CDATA[%propertydefinition.TDefinitionTable.nodeType.description]]></ATT>
                   <ATT name="MimeType"><![CDATA[text/plain]]></ATT>
@@ -293,7 +293,7 @@
             </LINK>
             <COMP relation="Descriptor">
               <OBJECT>
-                <ID name="" mc="Infrastructure.Note" uid="41247291-84fc-4b80-ab12-430b234af75c"/>
+                <ID name="" mc="Infrastructure.Note" uid="ac4a7cfd-e0e3-43a1-832d-acb1ab1b0bdb"/>
                 <ATTRIBUTES>
                   <ATT name="Content"><![CDATA[%propertydefinition.TDefinitionTable.nodeTypeImplementation.description]]></ATT>
                   <ATT name="MimeType"><![CDATA[text/plain]]></ATT>
@@ -323,7 +323,7 @@
             </LINK>
             <COMP relation="Descriptor">
               <OBJECT>
-                <ID name="" mc="Infrastructure.Note" uid="b6f97af4-cd76-4de4-aa33-dc22da65f698"/>
+                <ID name="" mc="Infrastructure.Note" uid="db298315-2e5e-46f3-a756-5e9398a7ddb5"/>
                 <ATTRIBUTES>
                   <ATT name="Content"><![CDATA[%propertydefinition.TDefinitionTable.policyTemplate.description]]></ATT>
                   <ATT name="MimeType"><![CDATA[text/plain]]></ATT>
@@ -353,7 +353,7 @@
             </LINK>
             <COMP relation="Descriptor">
               <OBJECT>
-                <ID name="" mc="Infrastructure.Note" uid="1e26286e-8968-42dd-adf0-3df4fe8d9342"/>
+                <ID name="" mc="Infrastructure.Note" uid="858d84ae-f8d7-4b75-9588-6d1239eaed69"/>
                 <ATTRIBUTES>
                   <ATT name="Content"><![CDATA[%propertydefinition.TDefinitionTable.policyType.description]]></ATT>
                   <ATT name="MimeType"><![CDATA[text/plain]]></ATT>
@@ -383,7 +383,7 @@
             </LINK>
             <COMP relation="Descriptor">
               <OBJECT>
-                <ID name="" mc="Infrastructure.Note" uid="f7361cd3-e89a-4dd1-811e-10dfac6939bb"/>
+                <ID name="" mc="Infrastructure.Note" uid="21b3dc3a-fbd8-4a48-81b7-4eb88b78e306"/>
                 <ATTRIBUTES>
                   <ATT name="Content"><![CDATA[%propertydefinition.TDefinitionTable.relationshipType.description]]></ATT>
                   <ATT name="MimeType"><![CDATA[text/plain]]></ATT>
@@ -413,7 +413,7 @@
             </LINK>
             <COMP relation="Descriptor">
               <OBJECT>
-                <ID name="" mc="Infrastructure.Note" uid="bd05d314-7467-4026-9c77-f7c04716bb1e"/>
+                <ID name="" mc="Infrastructure.Note" uid="b17fcf30-6acb-4170-9838-44313fefdec4"/>
                 <ATTRIBUTES>
                   <ATT name="Content"><![CDATA[%propertydefinition.TDefinitionTable.relationshipTypeImplementation.description]]></ATT>
                   <ATT name="MimeType"><![CDATA[text/plain]]></ATT>
@@ -443,7 +443,7 @@
             </LINK>
             <COMP relation="Descriptor">
               <OBJECT>
-                <ID name="" mc="Infrastructure.Note" uid="481c4513-c915-405d-aed8-d565f6a459d6"/>
+                <ID name="" mc="Infrastructure.Note" uid="873f6d63-5046-44d7-a6eb-db2dfdaccf9a"/>
                 <ATTRIBUTES>
                   <ATT name="Content"><![CDATA[%propertydefinition.TDefinitionTable.requirementType.description]]></ATT>
                   <ATT name="MimeType"><![CDATA[text/plain]]></ATT>
@@ -473,7 +473,7 @@
             </LINK>
             <COMP relation="Descriptor">
               <OBJECT>
-                <ID name="" mc="Infrastructure.Note" uid="5495cce4-1574-4849-9610-5be96357e8c3"/>
+                <ID name="" mc="Infrastructure.Note" uid="abe6169b-fb92-4220-9fb5-f057d2e171fb"/>
                 <ATTRIBUTES>
                   <ATT name="Content"><![CDATA[%propertydefinition.TDefinitionTable.serviceTemplate.description]]></ATT>
                   <ATT name="MimeType"><![CDATA[text/plain]]></ATT>
@@ -503,7 +503,7 @@
             </LINK>
             <COMP relation="Descriptor">
               <OBJECT>
-                <ID name="" mc="Infrastructure.Note" uid="73c3ca76-ff18-4d7d-929c-a00a2acf222c"/>
+                <ID name="" mc="Infrastructure.Note" uid="49a5d5df-12d4-4c25-acd1-753f92ace67d"/>
                 <ATTRIBUTES>
                   <ATT name="Content"><![CDATA[%propertydefinition.TDefinitionTable.targetNamespace.description]]></ATT>
                   <ATT name="MimeType"><![CDATA[text/plain]]></ATT>
@@ -533,7 +533,7 @@
             </LINK>
             <COMP relation="Descriptor">
               <OBJECT>
-                <ID name="" mc="Infrastructure.Note" uid="ed8bf44f-f7ad-409b-af1c-0a8f9315c6ee"/>
+                <ID name="" mc="Infrastructure.Note" uid="9cb12fe2-db13-41db-83e5-b2338fc28cac"/>
                 <ATTRIBUTES>
                   <ATT name="Content"><![CDATA[%propertydefinition.TDefinitionTable.types.description]]></ATT>
                   <ATT name="MimeType"><![CDATA[text/plain]]></ATT>
