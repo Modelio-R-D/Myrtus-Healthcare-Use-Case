@@ -1,7 +1,7 @@
 <?xml version="1.0" ?>
-<!--GENERATED FILE, PLEASE DO NOT EDIT!!!--><EXT object="Tosca model" version="4">
+<!--GENERATED FILE, PLEASE DO NOT EDIT!!!--><EXT object="TOSCA model" version="4">
   <OBJECT>
-    <ID name="Tosca model" mc="Standard.Package" uid="8fafc8f1-d14b-415f-a031-f82256892bdf"/>
+    <ID name="TOSCA model" mc="Standard.Package" uid="8fafc8f1-d14b-415f-a031-f82256892bdf"/>
     <PID name="new_game_session" mc="Standard.Package" uid="2ccc0e17-daa8-4b3d-8e19-346a7500e9a5"/>
     <ATTRIBUTES>
       <ATT name="IsInstantiable">false</ATT>
@@ -9,13 +9,13 @@
       <ATT name="IsLeaf">false</ATT>
       <ATT name="IsRoot">false</ATT>
       <ATT name="Visibility">Public</ATT>
-      <ATT name="Name"><![CDATA[Tosca model]]></ATT>
+      <ATT name="Name"><![CDATA[TOSCA model]]></ATT>
       <ATT name="status">1970354901745664</ATT>
     </ATTRIBUTES>
     <DEPENDENCIES>
       <COMP relation="OwnedElement">
         <COMPID name="Service Template" mc="Standard.Package" uid="6c8321ea-c134-43cc-8e7d-456952ad2900"/>
-        <COMPID name="VRClient_VA_Allocation_Topology_Template" mc="Standard.Class" uid="339b54ab-4146-4ebd-85b9-e558de5903a8"/>
+        <COMPID name="VA_Allocation_Topology_Template" mc="Standard.Class" uid="339b54ab-4146-4ebd-85b9-e558de5903a8"/>
         <COMPID name="Myrtus-Compute" mc="Standard.Class" uid="2601b46c-2849-4879-b267-ce930c2c2c99"/>
         <COMPID name="MyrtusSWComponent" mc="Standard.Class" uid="5e6af610-fb28-4eff-879b-65e5f6cae6cc"/>
       </COMP>
@@ -23,7 +23,7 @@
         <FOREIGNID name="ToscaModel" mc="Infrastructure.Stereotype" uid="20565008-115d-4fad-800f-134ab276f611"/>
       </LINK>
       <COMP relation="Product">
-        <COMPID name="VRClient_v5_Tosca" mc="Standard.StaticDiagram" uid="6ec62b44-082b-435a-bac0-7d6c97d03ac5"/>
+        <COMPID name="VRClient_v5_TOSCA" mc="Standard.StaticDiagram" uid="6ec62b44-082b-435a-bac0-7d6c97d03ac5"/>
         <COMPID name="VRClient_v5_ServiceTemplate" mc="Standard.StaticDiagram" uid="ab0715de-7a44-4301-9d5d-8715b10f89da"/>
       </COMP>
     </DEPENDENCIES>
