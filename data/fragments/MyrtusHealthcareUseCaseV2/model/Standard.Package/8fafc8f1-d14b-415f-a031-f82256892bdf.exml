@@ -1,7 +1,7 @@
 <?xml version="1.0" ?>
-<!--GENERATED FILE, PLEASE DO NOT EDIT!!!--><EXT object="TOSCA model" version="4">
+<!--GENERATED FILE, PLEASE DO NOT EDIT!!!--><EXT object="VA_Allocation TOSCA model" version="4">
   <OBJECT>
-    <ID name="TOSCA model" mc="Standard.Package" uid="8fafc8f1-d14b-415f-a031-f82256892bdf"/>
+    <ID name="VA_Allocation TOSCA model" mc="Standard.Package" uid="8fafc8f1-d14b-415f-a031-f82256892bdf"/>
     <PID name="new_game_session" mc="Standard.Package" uid="2ccc0e17-daa8-4b3d-8e19-346a7500e9a5"/>
     <ATTRIBUTES>
       <ATT name="IsInstantiable">false</ATT>
@@ -9,7 +9,7 @@
       <ATT name="IsLeaf">false</ATT>
       <ATT name="IsRoot">false</ATT>
       <ATT name="Visibility">Public</ATT>
-      <ATT name="Name"><![CDATA[TOSCA model]]></ATT>
+      <ATT name="Name"><![CDATA[VA_Allocation TOSCA model]]></ATT>
       <ATT name="status">1970354901745664</ATT>
     </ATTRIBUTES>
     <DEPENDENCIES>
