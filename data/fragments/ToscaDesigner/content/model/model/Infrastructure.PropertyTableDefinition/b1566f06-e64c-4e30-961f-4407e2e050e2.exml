@@ -23,7 +23,7 @@
             </LINK>
             <COMP relation="Descriptor">
               <OBJECT>
-                <ID name="" mc="Infrastructure.Note" uid="83c012a0-d402-4cbb-9d0d-78e0413dbdd1"/>
+                <ID name="" mc="Infrastructure.Note" uid="8877e6f6-36d7-4142-9884-536aa8a7ddb1"/>
                 <ATTRIBUTES>
                   <ATT name="Content"><![CDATA[%propertydefinition.ImportElementPropertyTable.File.description]]></ATT>
                   <ATT name="MimeType"><![CDATA[text/plain]]></ATT>
@@ -53,7 +53,7 @@
             </LINK>
             <COMP relation="Descriptor">
               <OBJECT>
-                <ID name="" mc="Infrastructure.Note" uid="6806b0cd-970b-426f-93be-9c043c560255"/>
+                <ID name="" mc="Infrastructure.Note" uid="7ff9d88c-4252-41c5-b73d-ce7577a2cb6c"/>
                 <ATTRIBUTES>
                   <ATT name="Content"><![CDATA[%propertydefinition.ImportElementPropertyTable.Namespace_uri.description]]></ATT>
                   <ATT name="MimeType"><![CDATA[text/plain]]></ATT>
@@ -83,7 +83,7 @@
             </LINK>
             <COMP relation="Descriptor">
               <OBJECT>
-                <ID name="" mc="Infrastructure.Note" uid="de9371d6-f395-43f2-b590-23518c6e31cb"/>
+                <ID name="" mc="Infrastructure.Note" uid="1619396f-0409-4a6f-bf13-a71add2bfe24"/>
                 <ATTRIBUTES>
                   <ATT name="Content"><![CDATA[%propertydefinition.ImportElementPropertyTable.Namespace_prefix.description]]></ATT>
                   <ATT name="MimeType"><![CDATA[text/plain]]></ATT>
