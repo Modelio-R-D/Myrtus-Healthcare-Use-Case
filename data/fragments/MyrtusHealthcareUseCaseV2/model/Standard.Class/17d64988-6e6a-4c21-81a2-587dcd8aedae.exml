@@ -74,7 +74,7 @@
           <ID name="ports" mc="Standard.Attribute" uid="9a58fec7-b64a-4ea2-874e-d0e8f23cdc52"/>
           <ATTRIBUTES>
             <ATT name="TypeConstraint"></ATT>
-            <ATT name="Value"><![CDATA[game:UDP:7777:31777:NodePort; relay:UDP:<RELAY_PORT>:<RELAY_NODEPORT>:NodePort]]></ATT>
+            <ATT name="Value"><![CDATA[game:UDP:7777:31777:NodePort]]></ATT>
             <ATT name="TargetIsClass">false</ATT>
             <ATT name="Changeable">AccesNone</ATT>
             <ATT name="IsDerived">false</ATT>
@@ -101,7 +101,7 @@
           <ID name="cpu" mc="Standard.Attribute" uid="79fbe487-5ad0-4f41-bdc5-6f368c5eebe9"/>
           <ATTRIBUTES>
             <ATT name="TypeConstraint"></ATT>
-            <ATT name="Value"><![CDATA[4]]></ATT>
+            <ATT name="Value"><![CDATA[2]]></ATT>
             <ATT name="TargetIsClass">false</ATT>
             <ATT name="Changeable">AccesNone</ATT>
             <ATT name="IsDerived">false</ATT>
@@ -128,7 +128,7 @@
           <ID name="memory" mc="Standard.Attribute" uid="fc97c609-1c4e-47ae-94e6-eddc70ae7ff1"/>
           <ATTRIBUTES>
             <ATT name="TypeConstraint"></ATT>
-            <ATT name="Value"><![CDATA[8Gi]]></ATT>
+            <ATT name="Value"><![CDATA[2Gi]]></ATT>
             <ATT name="TargetIsClass">false</ATT>
             <ATT name="Changeable">AccesNone</ATT>
             <ATT name="IsDerived">false</ATT>
@@ -152,37 +152,10 @@
           </DEPENDENCIES>
         </OBJECT>
         <OBJECT>
-          <ID name="args" mc="Standard.Attribute" uid="298452ba-097e-46d5-bb2c-25113ac8cdad"/>
-          <ATTRIBUTES>
-            <ATT name="TypeConstraint"></ATT>
-            <ATT name="Value"><![CDATA[-batchmode -nographics]]></ATT>
-            <ATT name="TargetIsClass">false</ATT>
-            <ATT name="Changeable">AccesNone</ATT>
-            <ATT name="IsDerived">false</ATT>
-            <ATT name="IsOrdered">false</ATT>
-            <ATT name="IsUnique">false</ATT>
-            <ATT name="MultiplicityMin"><![CDATA[1]]></ATT>
-            <ATT name="MultiplicityMax"><![CDATA[1]]></ATT>
-            <ATT name="Visibility">Public</ATT>
-            <ATT name="IsClass">false</ATT>
-            <ATT name="IsAbstract">false</ATT>
-            <ATT name="Name"><![CDATA[args]]></ATT>
-            <ATT name="status">1970354901745664</ATT>
-          </ATTRIBUTES>
-          <DEPENDENCIES>
-            <LINK relation="Type">
-              <FOREIGNID name="string" mc="Standard.DataType" uid="00000004-0000-000d-0000-000000000000"/>
-            </LINK>
-            <LINK relation="Extension">
-              <FOREIGNID name="TPropertyDef" mc="Infrastructure.Stereotype" uid="a5792de9-2c94-4367-970b-d370cf7c1555"/>
-            </LINK>
-          </DEPENDENCIES>
-        </OBJECT>
-        <OBJECT>
           <ID name="env" mc="Standard.Attribute" uid="ab2a5905-7ef3-46a2-9093-dd78c5dc7a6b"/>
           <ATTRIBUTES>
             <ATT name="TypeConstraint"></ATT>
-            <ATT name="Value"><![CDATA[SERVER_NAME=<SERVER_NAME>; BACKEND_API_KEY=<secret:gs-backend-api-key>]]></ATT>
+            <ATT name="Value"><![CDATA[SERVER_NAME=<SERVER_NAME>; BACKEND_API_KEY=<secret:gs-backend-api-key>; MIRTO_ENDPOINT=<MIRTO_ENDPOINT>; MIRTO_API_KEY=<secret:gs-mirto-api-key>; VA_API_KEY=<secret:gs-va-api-key>; GAME_SERVER_PUBLIC_ADDRESS=<GAME_SERVER_PUBLIC_ADDRESS>]]></ATT>
             <ATT name="TargetIsClass">false</ATT>
             <ATT name="Changeable">AccesNone</ATT>
             <ATT name="IsDerived">false</ATT>

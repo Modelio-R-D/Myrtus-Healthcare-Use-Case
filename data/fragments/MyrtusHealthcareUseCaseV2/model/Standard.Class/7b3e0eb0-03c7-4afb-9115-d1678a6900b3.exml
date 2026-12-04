@@ -128,7 +128,7 @@
           <ID name="memory" mc="Standard.Attribute" uid="7ded6c56-69c8-4a2b-a97a-3070b0325de7"/>
           <ATTRIBUTES>
             <ATT name="TypeConstraint"></ATT>
-            <ATT name="Value"><![CDATA[1Gi]]></ATT>
+            <ATT name="Value"><![CDATA[2Gi]]></ATT>
             <ATT name="TargetIsClass">false</ATT>
             <ATT name="Changeable">AccesNone</ATT>
             <ATT name="IsDerived">false</ATT>

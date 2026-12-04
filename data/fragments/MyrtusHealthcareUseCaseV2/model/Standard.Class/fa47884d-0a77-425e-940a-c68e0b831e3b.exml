@@ -101,7 +101,7 @@
           <ID name="cpu" mc="Standard.Attribute" uid="a03898dd-fc66-442b-adb2-c70ddae4f5d2"/>
           <ATTRIBUTES>
             <ATT name="TypeConstraint"></ATT>
-            <ATT name="Value"><![CDATA[0.5]]></ATT>
+            <ATT name="Value"><![CDATA[1]]></ATT>
             <ATT name="TargetIsClass">false</ATT>
             <ATT name="Changeable">AccesNone</ATT>
             <ATT name="IsDerived">false</ATT>
@@ -128,7 +128,7 @@
           <ID name="memory" mc="Standard.Attribute" uid="0ca84f02-8b83-43d2-a1a8-3ba771388bc9"/>
           <ATTRIBUTES>
             <ATT name="TypeConstraint"></ATT>
-            <ATT name="Value"><![CDATA[512Mi]]></ATT>
+            <ATT name="Value"><![CDATA[1Gi]]></ATT>
             <ATT name="TargetIsClass">false</ATT>
             <ATT name="Changeable">AccesNone</ATT>
             <ATT name="IsDerived">false</ATT>
