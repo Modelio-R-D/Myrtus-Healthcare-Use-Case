@@ -6,7 +6,7 @@
       <ATT name="LicenseKey">0</ATT>
       <ATT name="MajVersion">1</ATT>
       <ATT name="MinVersion">2</ATT>
-      <ATT name="MinMinVersion"><![CDATA[2]]></ATT>
+      <ATT name="MinMinVersion"><![CDATA[3]]></ATT>
       <ATT name="MinBinVersionCompatibility"></ATT>
       <ATT name="JavaClassName"><![CDATA[org.modelio.scriptserver.impl.ScriptServerModule]]></ATT>
       <ATT name="Name"><![CDATA[ScriptServer]]></ATT>
