@@ -310,6 +310,6 @@ Edit the model in Modelio, not the `.exml` files: they are Modelio's own XML for
 
 ## License
 
-Apache License 2.0: see [LICENSE](LICENSE).
+GNU General Public License v3.0: see [LICENSE](LICENSE).
 
 This work is part of the [MYRTUS Horizon Europe project](https://myrtus-project.eu/) (Grant No. 101135183).
