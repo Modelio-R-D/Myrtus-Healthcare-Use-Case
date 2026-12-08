@@ -17,7 +17,7 @@ Use it as learning material once you know the basics. It shows how to:
 | Modelio | Open Source 5.4.1 |
 | TOSCA Designer | 0.6.01 (included in the project) |
 | TOSCA output | TOSCA Simple Profile in YAML 1.3 (2.0 on request) |
-| Other MYRTUS use cases | [Face Application](https://github.com/Modelio-R-D/MyrtusFaceAppToscaDesigner) (start there), [Mobility (SafeTraffic)](https://github.com/Modelio-R-D/SafeTraffic_TNO_02052025) |
+| Other MYRTUS use cases | [Face Application](https://github.com/Modelio-R-D/MyrtusFaceAppToscaDesigner) (start there), [Safe Traffic Management](https://github.com/Modelio-R-D/SafeTraffic_TNO_02052025) (mobility) |
 
 New to TOSCA Designer? Start with the tutorial
 [Your first topology](https://github.com/Modelio-R-D/ToscaDesigner/blob/main/docs/Usage.md#your-first-topology),
