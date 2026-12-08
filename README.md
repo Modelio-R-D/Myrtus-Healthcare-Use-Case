@@ -262,8 +262,10 @@ to cyberattack*:
 - The goal is at the top. The gates below each node combine its children: here, any one child is enough.
 - Three attack surfaces: the **game server**, the **virtual agents** and the **patient devices**.
 - Each leaf is a concrete attack (denial of service, session hijacking, health data leakage, rogue VA requests,
-  sensor data spoofing, malicious actuator commands...), with a note naming its **countermeasure**: encryption,
-  key exchange, hashing, digital signatures, DDoS protection, AI malware detection.
+  sensor data spoofing, malicious actuator commands...), with a note naming its **countermeasure**.
+- **Green** attacks are countered by one of the four countermeasures developed in MYRTUS (hash, encryption-decryption,
+  key exchange, digital signature). **Beige** ones only have a proposed countermeasure (DDoS protection, malware
+  detection by AI, side-channel secure library).
 
 Attack Tree Designer has its own palette, with the **Attack Tree** tools (attacks, gates, countermeasures) and
 **Notes**:
