@@ -23,7 +23,7 @@
             </LINK>
             <COMP relation="Descriptor">
               <OBJECT>
-                <ID name="" mc="Infrastructure.Note" uid="42f28c2e-a176-4951-85ec-330e4ae662a7"/>
+                <ID name="" mc="Infrastructure.Note" uid="c154b383-0481-4efd-a287-604bdd843ecc"/>
                 <ATTRIBUTES>
                   <ATT name="Content"><![CDATA[%propertydefinition.TNodeTemplateProperty.name.description]]></ATT>
                   <ATT name="MimeType"><![CDATA[text/plain]]></ATT>
@@ -53,7 +53,7 @@
             </LINK>
             <COMP relation="Descriptor">
               <OBJECT>
-                <ID name="" mc="Infrastructure.Note" uid="046f92cf-6f77-42d1-8566-3bd8e133c415"/>
+                <ID name="" mc="Infrastructure.Note" uid="c6634afe-f82d-475d-968d-e28d6d1b5a01"/>
                 <ATTRIBUTES>
                   <ATT name="Content"><![CDATA[%propertydefinition.TNodeTemplateProperty.minInstances.description]]></ATT>
                   <ATT name="MimeType"><![CDATA[text/plain]]></ATT>
@@ -83,7 +83,7 @@
             </LINK>
             <COMP relation="Descriptor">
               <OBJECT>
-                <ID name="" mc="Infrastructure.Note" uid="a7268cb4-6a0a-4ccc-ab85-37d805de8780"/>
+                <ID name="" mc="Infrastructure.Note" uid="4871e6b6-0885-4298-9a3e-40c0149a91a5"/>
                 <ATTRIBUTES>
                   <ATT name="Content"><![CDATA[%propertydefinition.TNodeTemplateProperty.maxInstances.description]]></ATT>
                   <ATT name="MimeType"><![CDATA[text/plain]]></ATT>
